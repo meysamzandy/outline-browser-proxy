@@ -1,0 +1,101 @@
+{
+  "productName": {
+    "message": "پراکسی Outline برای کروم"
+  },
+  "description": {
+    "message": "ترافیک وب Chrome را با کلید Outline مسیریابی کنید و مقصدهایی را که مستقیم باز می‌شوند انتخاب کنید."
+  },
+  "language": {
+    "message": "زبان رابط"
+  },
+  "connection": {
+    "message": "اتصال"
+  },
+  "statusOff": {
+    "message": "قطع"
+  },
+  "statusActive": {
+    "message": "پراکسی فعال"
+  },
+  "statusInterrupted": {
+    "message": "اتصال برقرار نیست"
+  },
+  "keyLabel": {
+    "message": "کلید دسترسی Outline"
+  },
+  "keyHint": {
+    "message": "کلید در همین پروفایل مرورگر ذخیره می‌شود."
+  },
+  "keySaved": {
+    "message": "کلید ذخیره شده است. برای عوض کردنش کلید جدید وارد کنید."
+  },
+  "connect": {
+    "message": "اتصال"
+  },
+  "reconnect": {
+    "message": "اتصال دوباره"
+  },
+  "disconnect": {
+    "message": "قطع اتصال"
+  },
+  "bypass": {
+    "message": "مسیرهای مستقیم"
+  },
+  "bypassHint": {
+    "message": "هر دامنه، آی‌پی یا بازهٔ آی‌پی را در یک خط بنویسید."
+  },
+  "save": {
+    "message": "ذخیرهٔ مسیرها"
+  },
+  "saved": {
+    "message": "مسیرهای مستقیم ذخیره شدند."
+  },
+  "preview": {
+    "message": "برای اتصال یا ذخیرهٔ مسیرها، اکستنشن را در Chrome باز کنید."
+  },
+  "invalidRule": {
+    "message": "مسیر مستقیم در خط {line} معتبر نیست."
+  },
+  "invalidKey": {
+    "message": "یک کلید معتبر Outline وارد کنید."
+  },
+  "unsupportedKey": {
+    "message": "قالب کلید Outline معتبر یا پشتیبانی‌شده نیست."
+  },
+  "downloadFailed": {
+    "message": "دریافت کانفیگ پویا از نشانی کلید انجام نشد."
+  },
+  "listenFailed": {
+    "message": "راه‌اندازی پراکسی محلی ممکن نشد."
+  },
+  "timeout": {
+    "message": "برنامهٔ محلی به‌موقع پاسخ نداد."
+  },
+  "missingHost": {
+    "message": "اول برنامهٔ محلی لینوکس را نصب کنید."
+  },
+  "hostDisconnected": {
+    "message": "ارتباط با برنامهٔ محلی قطع شد."
+  },
+  "invalidResponse": {
+    "message": "برنامهٔ محلی پاسخ نامعتبری داد."
+  },
+  "proxyControlled": {
+    "message": "تنظیم پراکسی در اختیار اکستنشن یا سیاست دیگری است."
+  },
+  "privacyFailed": {
+    "message": "تغییر تنظیم اتصال مستقیم WebRTC ممکن نشد."
+  },
+  "reconnectToSave": {
+    "message": "برای تغییر مسیرها دوباره وصل شوید."
+  },
+  "invalidRequest": {
+    "message": "درخواست نامعتبر است."
+  },
+  "error": {
+    "message": "این کار انجام نشد. دوباره امتحان کنید."
+  },
+  "support": {
+    "message": "نصب و پشتیبانی"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_productName__",
+  "description": "__MSG_description__",
+  "version": "1.1.0",
+  "minimum_chrome_version": "105",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxAv94HL5L8U98TvY53gtdZwf/Zr/25AGZJ5TefhsUtSnjTFBgr3u807QjV2Egi0AOxiPbWFfTRv++lkTYFDhJv8qFKmQr2u4HHkKM4eGQXHhzQ5yKL816ogkzzFsJbBWjoaHEZJBClZ0MCQjlZMM8pdWUJczMhAMO/jUs/TokRJiTB/+h1+JEeCJEHRF+uck1aCDtzZFAwtKnnboh7BztpwgZeoLuBW1PAfLlSQiewpS35iLa2kV+InwEOYHAWLRB/j8g5PJaF9eKVom95hnmI47/BC/viPR5Yu8w9MaTuc3Rsfg1yut+b4640HpHjGnrDBZAdseN/bH8FXEqm4QnQIDAQAB",
+  "permissions": [
+    "nativeMessaging",
+    "privacy",
+    "proxy",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png"
+    }
+  },
+  "default_locale": "en",
+  "author": "Meysam Zandy",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "homepage_url": "https://meysamzandy.github.io/outline-browser-proxy/"
+}

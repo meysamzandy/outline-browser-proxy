@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Outline Browser Proxy</title>
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img class="mark" src="icons/48.png" alt="" width="40" height="40">
+      <h1 data-text="productName">Outline Browser Proxy</h1>
+      <select id="language" data-aria="language" aria-label="Interface language">
+        <option value="en" lang="en">English</option>
+        <option value="fa" lang="fa">فارسی</option>
+      </select>
+    </header>
+    <section class="connection" aria-labelledby="connection-title">
+      <div class="connection-header">
+        <h2 id="connection-title" data-text="connection">Connection</h2>
+        <span class="status" id="status" role="status">Disconnected</span>
+      </div>
+      <label for="key" data-text="keyLabel">Outline access key</label>
+      <input id="key" type="password" dir="ltr" autocomplete="off" spellcheck="false" placeholder="ss://… / ssconf://…" aria-describedby="key-hint" maxlength="16384">
+      <p class="hint" id="key-hint">Your key is stored in this browser profile.</p>
+      <div class="actions">
+        <button type="button" class="primary" id="connect">Connect</button>
+        <button type="button" id="disconnect" data-text="disconnect" hidden>Disconnect</button>
+      </div>
+    </section>
+    <section class="bypass" aria-labelledby="bypass-title">
+      <h2 id="bypass-title" data-text="bypass">Direct routes</h2>
+      <label class="hint" for="bypass" data-text="bypassHint">Enter one domain, IP address or IP range per line.</label>
+      <textarea id="bypass" dir="ltr" rows="3" spellcheck="false" maxlength="12000" placeholder="example.com&#10;*.example.ir&#10;192.168.1.0/24"></textarea>
+      <button type="button" class="save" id="save" data-text="save">Save routes</button>
+    </section>
+    <p class="message" id="message" role="status" hidden></p>
+    <footer><a href="https://www.linkedin.com/in/meysamznd/" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Meysam Zandy</a><a href="https://meysamzandy.github.io/outline-browser-proxy/" target="_blank" rel="noopener noreferrer" data-text="support">Setup and support</a></footer>
+  </main>
+</body>
+</html>

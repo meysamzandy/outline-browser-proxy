@@ -1,0 +1,101 @@
+{
+  "productName": {
+    "message": "Outline Browser Proxy"
+  },
+  "description": {
+    "message": "Use your Outline access key for Chrome web traffic and choose which hosts connect directly."
+  },
+  "language": {
+    "message": "Interface language"
+  },
+  "connection": {
+    "message": "Connection"
+  },
+  "statusOff": {
+    "message": "Disconnected"
+  },
+  "statusActive": {
+    "message": "Proxy active"
+  },
+  "statusInterrupted": {
+    "message": "Connection interrupted"
+  },
+  "keyLabel": {
+    "message": "Outline access key"
+  },
+  "keyHint": {
+    "message": "Your key is stored in this browser profile."
+  },
+  "keySaved": {
+    "message": "Key saved. Enter a new key to replace it."
+  },
+  "connect": {
+    "message": "Connect"
+  },
+  "reconnect": {
+    "message": "Reconnect"
+  },
+  "disconnect": {
+    "message": "Disconnect"
+  },
+  "bypass": {
+    "message": "Direct routes"
+  },
+  "bypassHint": {
+    "message": "Enter one domain, IP address or IP range per line."
+  },
+  "save": {
+    "message": "Save routes"
+  },
+  "saved": {
+    "message": "Direct routes saved."
+  },
+  "preview": {
+    "message": "Open the extension in Chrome to connect or save routes."
+  },
+  "invalidRule": {
+    "message": "The direct route on line {line} is invalid."
+  },
+  "invalidKey": {
+    "message": "Enter a valid Outline access key."
+  },
+  "unsupportedKey": {
+    "message": "This Outline key is invalid or uses an unsupported format."
+  },
+  "downloadFailed": {
+    "message": "The configuration could not be downloaded from the key URL."
+  },
+  "listenFailed": {
+    "message": "The local proxy could not start."
+  },
+  "timeout": {
+    "message": "The companion app took too long to respond."
+  },
+  "missingHost": {
+    "message": "Install the Linux companion app first."
+  },
+  "hostDisconnected": {
+    "message": "The companion app disconnected."
+  },
+  "invalidResponse": {
+    "message": "The companion app sent an invalid response."
+  },
+  "proxyControlled": {
+    "message": "Another extension or policy controls the Chrome proxy settings."
+  },
+  "privacyFailed": {
+    "message": "Chrome could not apply the WebRTC setting."
+  },
+  "reconnectToSave": {
+    "message": "Reconnect before changing direct routes."
+  },
+  "invalidRequest": {
+    "message": "The request is invalid."
+  },
+  "error": {
+    "message": "The action could not be completed. Try again."
+  },
+  "support": {
+    "message": "Setup and support"
+  }
+}
